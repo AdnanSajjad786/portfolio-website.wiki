@@ -1,3 +1,5 @@
+
+<img width="1086" height="1448" alt="Adnan-Sajjad-2026" src="https://github.com/user-attachments/assets/bc62f98e-d6ba-4a06-8bb7-03d4ae79e719" />
 # Adnan Sajjad — Portfolio Wiki
 
 Welcome to my portfolio wiki. This space documents my professional projects, business solutions, and technology experience.
